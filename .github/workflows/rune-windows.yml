@@ -140,11 +140,13 @@ jobs:
         with:
           name: Codeply-Rune-windows-x64
           path: dist/Codeply-Rune-windows-x64.zip
+          retention-days: 3
 
       - uses: actions/upload-artifact@v4
         with:
           name: Codeply-Setup
           path: dist/Codeply-Setup.exe
+          retention-days: 3
 
       # The update feed the app reads (src/update.rs): this version, its engine id, Codeply.exe on
       # its own (a small update swaps just that) and the installer (a bigger one), with checksums,

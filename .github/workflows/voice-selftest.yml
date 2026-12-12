@@ -88,3 +88,4 @@ jobs:
           name: voice-report-${{ runner.os }}
           path: voice-report.json
           if-no-files-found: ignore
+          retention-days: 3
