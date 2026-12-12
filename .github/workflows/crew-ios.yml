@@ -92,6 +92,7 @@ jobs:
         with:
           name: CodeplyCrew-ipa
           path: CodeplyCrew.ipa
+          retention-days: 3
 
       # One fixed download link that always has the newest build.
       - name: Publish to the crew-ios-latest release
